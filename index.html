@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mardana Putra — IT Student, Software Engineer & Visual Creator</title>
+  <meta name="description"
+    content="Portofolio Mardana Putra: Mahasiswa IT, Software Engineer, Visual Creator (Fotografi & Videografi), serta Penggerak Organisasi.">
+
+  <!-- Google Fonts: Space Grotesk & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Background Space Canvas & Ambient Glows -->
+  <canvas id="space-canvas"></canvas>
+  <div class="ambient-glow glow-top-center"></div>
+  <div class="ambient-glow glow-mid-left"></div>
+  <div class="ambient-glow glow-bottom-right"></div>
+
+  <!-- Floating Glassmorphic Navbar -->
+  <div class="header-wrapper">
+    <nav class="navbar">
+      <a href="#home" class="nav-brand">
+        <img src="assets/images/logo-avatar.png" alt="Logo" class="brand-icon">
+        <span class="brand-name">Mardana Putra</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta-btn">
+        <i class="fas fa-paper-plane"></i>
+        <span>Contact Me</span>
+      </a>
+
+      <button class="mobile-toggle" aria-label="Toggle Navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Mobile Dropdown Menu -->
+  <div class="mobile-nav-menu">
+    <a href="#home" class="mobile-nav-link">Home</a>
+    <a href="#about" class="mobile-nav-link">About Me</a>
+    <a href="#projects" class="mobile-nav-link">Projects & Karya</a>
+    <a href="#experience" class="mobile-nav-link">Edukasi & Organisasi</a>
+    <a href="#contact" class="mobile-nav-link">Hubungi Saya</a>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- HERO SECTION (Inspired by Reference) -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <h1 class="hero-title text-gradient">
+          "Don't stop when you're tired, stop when you're done."
+        </h1>
+
+        <p class="hero-description">
+          An Informatics Engineering student with a focus on software engineering,
+          complemented by an aesthetic sensibility for
+          <span style="color: #ffffff; font-weight: 600;">Photography &
+            Videography</span>,
+          as well as strong social and communication skills adaptable to diverse environments.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-arrow-down"></i>
+            <span>Lihat Portofolio</span>
+          </a>
+          <a href="#contact" class="btn btn-glass">
+            <i class="fas fa-envelope"></i>
+            <span>Hubungi Saya</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3D Perspective Hero Showcase Carousel -->
+      <div class="hero-showcase">
+        <div class="showcase-track">
+          <!-- Card 1: sumber belajar (YouTube Shorts Video) -->
+          <div class="showcase-card" data-modal-target data-title="Sumber Belajar Digital — Video Edukatif"
+            data-desc="Media pembelajaran & konten edukasi digital interaktif. Putar langsung preview video di website ini atau kunjungi tautan YouTube resminya."
+            data-youtube="QT3ZDNoObpc" data-link="https://youtube.com/shorts/QT3ZDNoObpc"
+            data-img="https://img.youtube.com/vi/QT3ZDNoObpc/hqdefault.jpg">
+            <div style="position: relative; width: 100%; height: 180px; overflow: hidden; background: #000;">
+              <img src="https://img.youtube.com/vi/QT3ZDNoObpc/hqdefault.jpg"
+                alt="Sumber Belajar Digital YouTube Preview"
+                onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80'"
+                style="width: 100%; height: 100%; object-fit: cover;">
+              <div class="play-indicator">
+                <i class="fas fa-play"></i>
+              </div>
+            </div>
+            <div class="showcase-card-overlay">
+              <span class="showcase-tag">Sumber Belajar Digital</span>
+              <h3 class="showcase-title">Interactive Learning Video</h3>
+            </div>
+          </div>
+
+          <!-- Card 2: game interaktif (Eco-Bot & RoboLogic) -->
+          <div class="showcase-card game-card-trigger" id="card-game-trigger" role="button" tabindex="0"
+            title="Klik untuk memilih game yang ingin dimainkan">
+            <div style="position: relative; width: 100%; height: 180px; overflow: hidden; background: #000;">
+              <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80"
+                alt="Game Koding Interaktif">
+              <div class="game-floating-badge">
+                <i class="fas fa-gamepad"></i> 2 Games
+              </div>
+            </div>
+            <div class="showcase-card-overlay">
+              <span class="showcase-tag">Game Interaktif</span>
+              <h3 class="showcase-title">Eco-Bot & RoboLogic</h3>
+            </div>
+          </div>
+
+          <!-- Card 3: kelas digital -->
+          <div class="showcase-card" id="card-kelas-trigger" role="button" tabindex="0"
+            title="Klik untuk melihat modul Kelas Digital">
+            <div style="position: relative; width: 100%; height: 180px; overflow: hidden; background: #000;">
+              <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=600&q=80"
+                alt="Kelas Digital Preview" style="width: 100%; height: 100%; object-fit: cover;">
+              <div class="game-floating-badge">
+                <i class="fas fa-chalkboard-teacher"></i> 4 Modul
+              </div>
+            </div>
+            <div class="showcase-card-overlay">
+              <span class="showcase-tag">Kelas Digital</span>
+              <h3 class="showcase-title">Ruang Belajar Interaktif</h3>
+            </div>
+          </div>
+
+          <!-- Card 4: Bank Soal -->
+          <div class="showcase-card" id="card-banksoal-trigger" role="button" tabindex="0"
+            title="Klik untuk membuka Bank Soal & Simulasi Kuis">
+            <div style="position: relative; width: 100%; height: 180px; overflow: hidden; background: #000;">
+              <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80"
+                alt="Bank Soal Preview" style="width: 100%; height: 100%; object-fit: cover;">
+              <div class="game-floating-badge">
+                <i class="fas fa-clipboard-check"></i> 50+ Soal
+              </div>
+            </div>
+            <div class="showcase-card-overlay">
+              <span class="showcase-tag">Bank Soal</span>
+              <h3 class="showcase-title">Simulasi & Kuis Koding</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION (WHO I AM - Layout matching reference) -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Left: Narrative & Skills -->
+          <div class="about-info">
+            <h2>Hello, I am <span class="text-gradient">Mardana Putra</span></h2>
+            <div class="about-role">IT Student, Software Engineering & Creative Director</div>
+
+            <p class="about-bio">
+              Saya adalah mahasiswa Teknik Informatika di Universitas Pendidikan Ganesha, dengan Program Studi Teknologi
+              Rekayasa Perangkat Lunak. Saya memiliki minat yang kuat terhadap teknologi dan bisnis.
+            </p>
+
+            <!-- 3 Core Pillars -->
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <div class="pillar-icon icon-tech">
+                  <i class="fas fa-code"></i>
+                </div>
+                <div class="pillar-content">
+                  <h4>Software Engineering & Game Developer</h4>
+                  <p>Membangun web app modern yang responsif, berkinerja tinggi, dan scalable menggunakan stack frontend
+                    & backend terkini.</p>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-icon icon-camera">
+                  <i class="fas fa-camera-retro"></i>
+                </div>
+                <div class="pillar-content">
+                  <h4>Fotografi & Videografi Sinematik</h4>
+                  <p>Menangkap emosi dan narasi melalui foto jurnalistik, event documentation, video promosi, serta
+                    color grading yang matang.</p>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-icon icon-social">
+                  <i class="fas fa-users"></i>
+                </div>
+                <div class="pillar-content">
+                  <h4>Kegiatan & Organisasi</h4>
+                  <p>Berpengalaman memimpin divisi media komunikasi, mengelola relasi publik, dan mengorganisir berbagai
+                    event berskala besar.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stack Badges -->
+            <div class="stack-title">Tech & Creative Toolkit</div>
+            <div class="tech-icons-row">
+              <span class="stack-badge"><i class="fab fa-html5"></i> HTML5</span>
+              <span class="stack-badge"><i class="fab fa-css3-alt"></i> CSS3 / Tailwind</span>
+              <span class="stack-badge"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="stack-badge"><i class="fab fa-react"></i> React.js</span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M18.665 21.978C16.687 23.272 14.43 24 12 24 5.373 24 0 18.627 0 12S5.373 0 12 0s12 5.373 12 12c0 3.16-.975 6.09-2.643 8.502l-11.433-14.7H7.714v12.396h2.214V7.545l10.951 14.433h-2.214zm-4.451-9.98L12 9.07v6.33h2.214v-3.402z" />
+                </svg>
+                Next.js
+              </span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M4.125 0L0 4.125l9.28 9.28h6.47L4.125 0zm15.75 0l-5.625 5.625 4.125 4.125 5.625-5.625L19.875 0zM0 19.875L4.125 24l9.28-9.28V8.25L0 19.875zm19.875 4.125L24 19.875l-9.28-9.28h-6.47l11.625 13.405z" />
+                </svg>
+                Dart
+              </span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.37zM14.28 10.428l-5.74 5.74 5.74 5.74h7.4l-5.74-5.74 5.74-5.74z" />
+                </svg>
+                Flutter
+              </span>
+              <span class="stack-badge"><i class="fab fa-node-js"></i> Node.js</span>
+              <span class="stack-badge"><i class="fab fa-golang"></i> Golang</span>
+              <span class="stack-badge"><i class="fab fa-java"></i> Java</span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M11.666 0A11.667 11.667 0 0 0 0 11.667a11.667 11.667 0 0 0 11.666 11.666c5.568 0 10.22-3.896 11.41-9.083h-3.32a8.344 8.344 0 0 1-8.09 5.75 8.333 8.333 0 0 1-8.333-8.333 8.333 8.333 0 0 1 8.333-8.334c3.67 0 6.786 2.378 7.935 5.7h3.35A11.652 11.652 0 0 0 11.666 0zm7 7.5v2.5h-2.5v1.667h2.5v2.5h1.667v-2.5h2.5V10h-2.5V7.5h-1.667zm-3.333 3.333v2.5h-2.5V15h2.5v2.5h1.667V15h2.5v-1.667h-2.5v-2.5h-1.667z" />
+                </svg>
+                C++
+              </span>
+              <span class="stack-badge"><i class="fab fa-php"></i> PHP</span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M16.56 12.87c-.6-.73-1.63-1.33-2.67-1.33-1.22 0-2.31.84-2.31 2.22 0 1.54 1.3 2.19 2.53 2.19 1.13 0 2.21-.52 2.78-1.21l1.52 1.34c-1.04 1.25-2.57 1.83-4.3 1.83-2.8 0-4.63-1.89-4.63-4.15 0-2.39 1.94-4.18 4.41-4.18 1.63 0 3.09.68 4.09 1.77l-1.42 1.52zm-12.7 5.04h-2.1v-7.8h2.1v7.8zm3.8 0H5.56v-7.8h2.1v7.8zm3.8 0H9.36v-7.8h2.1v7.8z" />
+                </svg>
+                MySQL
+              </span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M12.02 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12.02 0zm5.12 7.78c.37.52.56 1.14.56 1.83 0 1.2-.5 2.14-1.51 2.83l.83 2.76h-1.6l-.68-2.26c-.34.1-.7.15-1.08.15H11.5v4.11H9.86V7.78h3.8c1.39 0 2.56.34 3.48 1zm-3.5 3.32h1.64c.55 0 .99-.14 1.32-.42.33-.28.49-.66.49-1.15 0-.47-.16-.84-.49-1.12-.33-.28-.77-.42-1.32-.42h-1.64v3.11z" />
+                </svg>
+                PostgreSQL
+              </span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M21.362 9.354H12V.396a.396.396 0 0 0-.716-.233L.198 13.916a.396.396 0 0 0 .313.638h9.362v8.958a.396.396 0 0 0 .716.233l11.086-13.753a.396.396 0 0 0-.313-.638z" />
+                </svg>
+                Supabase
+              </span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M3.89 15.672L6.255.461A.542.542 0 0 1 7.27.284l2.543 4.772zm16.794 3.692l-2.25-14a.54.54 0 0 0-.919-.304L3.316 19.365l7.858 4.411a2.171 2.171 0 0 0 2.12 0l7.39-4.412zm-12.064-5.07l1.79-3.418a.542.542 0 0 1 .962.012l1.635 3.406z" />
+                </svg>
+                Firecloud
+              </span>
+              <span class="stack-badge"><i class="fab fa-docker"></i> Docker</span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M12 0L1.605 6v12L12 24l10.395-6V6L12 0zm6.18 15.684l-2.07 1.194-4.89-6.396v5.202H8.97V8.316l2.07-1.194 4.89 6.396V8.316h2.25v7.368z" />
+                </svg>
+                Nginx
+              </span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path d="M24 22.525H0l12-21.05 12 21.05z" />
+                </svg>
+                Vercel
+              </span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M11.996 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm4.27 15.932l-3.32-3.32 3.32-3.32a.798.798 0 0 0 0-1.13.798.798 0 0 0-1.13 0l-3.886 3.886a.798.798 0 0 0 0 1.129l3.886 3.885c.312.312.818.312 1.13 0a.798.798 0 0 0 0-1.13zM7.734 8.068l3.32 3.32-3.32 3.32a.798.798 0 0 0 0 1.13.798.798 0 0 0 1.13 0l3.886-3.885a.798.798 0 0 0 0-1.13L8.864 6.938a.798.798 0 0 0-1.13 0 .798.798 0 0 0 0 1.13z" />
+                </svg>
+                Ngrok
+              </span>
+              <span class="stack-badge"><i class="fab fa-git-alt"></i> Git / GitHub</span>
+              <span class="stack-badge"><i class="fab fa-unity"></i> Unity</span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M12.002 0l-9.84 5.682v11.364l9.84 5.682 9.84-5.682V5.682L12.002 0zm-1.093 1.905l8.747 5.05-8.747 5.05-8.747-5.05 8.747-5.05zm-7.654 6.945l7.654 4.419v8.838l-7.654-4.42V8.85zm9.835 13.257V13.27l7.654-4.42v8.838l-7.654 4.42z" />
+                </svg>
+                WebGL
+              </span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M12.012 0L1.758 5.92v12.16L12.012 24l10.23-5.92V5.92L12.012 0zm0 2.316l7.98 4.608-2.66 1.536-7.98-4.608 2.66-1.536zm-8.256 4.764l6.252 3.612v3.072l-6.252-3.612V7.08zm8.256 4.764l6.252-3.612v3.072l-6.252 3.612v-3.072zm0 4.608l6.252-3.612v3.072l-6.252 3.612v-3.072zm-8.256.156l6.252 3.612v3.072l-6.252-3.612v-3.072z" />
+                </svg>
+                SketchUp
+              </span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M12.635 0a3.618 3.618 0 0 0-3.618 3.618c0 .248.026.491.074.726L3.993 6.918A3.618 3.618 0 0 0 .375 10.536c0 1.998 1.62 3.618 3.618 3.618.324 0 .638-.043.937-.123l1.83 3.659A7.24 7.24 0 0 0 6.18 20.382 7.236 7.236 0 0 0 13.416 24a7.236 7.236 0 0 0 7.236-7.236c0-3.712-2.8-6.772-6.398-7.182l-.462-2.31a3.618 3.618 0 0 0 2.461-3.654A3.618 3.618 0 0 0 12.635 0zm.78 12.012a4.824 4.824 0 1 1 0 9.648 4.824 4.824 0 0 1 0-9.648zm0 2.412a2.412 2.412 0 1 0 0 4.824 2.412 2.412 0 0 0 0-4.824z" />
+                </svg>
+                Blender 3D
+              </span>
+              <span class="stack-badge"><i class="fas fa-film"></i> Premiere Pro</span>
+              <span class="stack-badge"><i class="fas fa-video"></i> Capcut</span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="4"></rect>
+                  <path d="M7 16V8h3.5a2.5 2.5 0 0 1 0 5H7"></path>
+                  <path d="M14 14.5a1.5 1.5 0 0 0 3 0c0-1.5-3-1-3-2.5a1.5 1.5 0 0 1 3 0"></path>
+                </svg>
+                Photoshop
+              </span>
+              <span class="stack-badge"><i class="fas fa-camera"></i> Lightroom</span>
+              <span class="stack-badge">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                  <path
+                    d="M12 0C5.372 0 0 5.372 0 12c0 6.627 5.372 12 12 12s12-5.373 12-12c0-6.628-5.372-12-12-12zm-.188 18.067c-3.79 0-6.302-2.612-6.302-6.067 0-3.487 2.57-6.067 6.302-6.067 2.08 0 3.65.753 4.672 1.928l-1.747 1.747c-.777-.84-1.77-1.307-2.925-1.307-2.28 0-3.818 1.63-3.818 3.7 0 2.07 1.538 3.699 3.818 3.699 1.154 0 2.148-.467 2.925-1.307l1.747 1.747c-1.022 1.175-2.592 1.927-4.672 1.927z" />
+                </svg>
+                Canva
+              </span>
+              <span class="stack-badge"><i class="fab fa-figma"></i> Figma</span>
+            </div>
+
+            <a href="#contact" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i>
+              <span>Let's Collaborate</span>
+            </a>
+          </div>
+
+          <!-- Right: Circular Avatar with Glow & Floating Stats -->
+          <div class="about-avatar-wrapper">
+            <div class="avatar-backdrop"></div>
+            <div class="avatar-ring"></div>
+
+            <div class="avatar-circle">
+              <img src="assets/images/logo-avatar.png" alt="Mardana Putra Logo" class="avatar-img">
+            </div>
+
+            <!-- Floating Stat Pill 1 -->
+            <div class="floating-stat-pill pill-pos-1">
+              <i class="fas fa-laptop-code stat-icon"></i>
+              <div class="stat-text">
+                <span class="stat-num" data-target="15" data-suffix="+">0</span>
+                <span class="stat-label">Proyek Selesai</span>
+              </div>
+            </div>
+
+            <!-- Floating Stat Pill 2 -->
+            <div class="floating-stat-pill pill-pos-2">
+              <i class="fas fa-award stat-icon"></i>
+              <div class="stat-text">
+                <span class="stat-num" data-target="4" data-suffix="+ Org">0</span>
+                <span class="stat-label">Pengalaman Organisasi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORGANIZATIONS & COMMUNITY ROW (Inspired by "Meet our customers") -->
+    <section class="affiliations-section">
+      <div class="container affiliations-grid">
+        <div class="affiliations-lead">
+          <h4>Komunitas & Mitra</h4>
+          <p>Organisasi kampus dan komunitas yang pernah berkolaborasi bersama saya.</p>
+        </div>
+        <div class="affiliations-logos">
+          <div class="affil-item"><i class="fas fa-university"></i> Himpunan IT (HMTI)</div>
+          <div class="affil-item"><i class="fas fa-video"></i> UKM Multimedia</div>
+          <div class="affil-item"><i class="fas fa-sitemap"></i> BEM Fakultas</div>
+          <div class="affil-item"><i class="fab fa-google"></i> GDG on Campus</div>
+          <div class="affil-item"><i class="fas fa-code-branch"></i> Open Source Club</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS & KARYA SECTION (With Interactive Filters) -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header-centered">
+          <h2 class="hero-title text-gradient" style="font-size: 2.5rem; margin-bottom: 1rem;">
+            Karya Teknologi & Kreatif
+          </h2>
+          <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">
+            Koleksi proyek perangkat lunak, produksi visual fotografi & videografi, serta publikasi kegiatan organisasi.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-wrapper">
+          <div class="filter-nav">
+            <button class="filter-btn active" data-filter="all">
+              <i class="fas fa-layer-group"></i> Semua
+            </button>
+            <button class="filter-btn" data-filter="tech">
+              <i class="fas fa-code"></i> Software & IT
+            </button>
+            <button class="filter-btn" data-filter="media">
+              <i class="fas fa-coins"></i> Creative
+            </button>
+            <button class="filter-btn" data-filter="org">
+              <i class="fas fa-users"></i> Organisasi
+            </button>
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1: SIPPOL PP BULELENG -->
+          <div class="project-card" data-category="tech">
+            <div class="project-thumb">
+              <span class="project-category-badge">WebGIS & Layanan Aduan</span>
+              <img src="assets/images/projects/satpol-pp.png" alt="SIPPOL PP BULELENG">
+              <div class="project-overlay-action">
+                <a href="#" class="action-circle-btn" data-modal-target
+                  data-title="SIPPOL PP BULELENG — Sistem Informasi Geospasial Ketertiban Umum"
+                  data-desc="Platform WebGIS interaktif komprehensif untuk Satuan Polisi Pamong Praja guna memonitor titik kerawanan pelanggaran ketertiban, persebaran pos jaga, pendataan aset daerah, dan manajemen rute patroli lapangan secara real-time berbasis koordinat spasial akurat."
+                  data-link="https://satpol.wefgis.com/" data-img="assets/images/projects/satpol-pp.png">
+                  <i class="fas fa-eye"></i>
+                </a>
+                <a href="https://satpol.wefgis.com/" target="_blank" rel="noopener" class="action-circle-btn"
+                  title="Kunjungi Live Website">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">
+                <a href="https://satpol.wefgis.com/" target="_blank" rel="noopener">
+                  SIPPOL PP BULELENG <i class="fas fa-arrow-up-right-from-square"
+                    style="font-size: 0.75rem; vertical-align: middle; opacity: 0.7;"></i>
+                </a>
+              </h3>
+              <p class="project-desc">
+                Sistem informasi geospasial tematik untuk pemetaan kerawanan ketertiban umum, aset pengamanan, dan
+                koordinasi rute patroli Satpol PP secara real-time.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">WebGIS</span>
+                <span class="project-tag">Spatial Analysis</span>
+                <span class="project-tag">Leaflet</span>
+                <span class="project-tag">GeoJSON</span>
+                <span class="project-tag">Dashboard</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: SISANGKET -->
+          <div class="project-card" data-category="tech">
+            <div class="project-thumb">
+              <span class="project-category-badge">E-Government Portal</span>
+              <img src="assets/images/projects/sisangket.jpg" alt="SISANGKET">
+              <div class="project-overlay-action">
+                <a href="#" class="action-circle-btn" data-modal-target
+                  data-title="SISANGKET — Portal Layanan Digital & Sistem Informasi Kelurahan Sangket"
+                  data-desc="Platform e-government terpadu untuk digitalisasi layanan kependudukan warga Kelurahan Sangket, Sukasada - Buleleng. Menyediakan pengajuan surat permohonan digital, profil dan transparansi potensi wilayah, publikasi agenda kegiatan, serta struktur aparatur kelurahan."
+                  data-link="https://sisangket.vercel.app/" data-img="assets/images/projects/sisangket.jpg">
+                  <i class="fas fa-eye"></i>
+                </a>
+                <a href="https://sisangket.vercel.app/" target="_blank" rel="noopener" class="action-circle-btn"
+                  title="Kunjungi Live Website">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">
+                <a href="https://sisangket.vercel.app/" target="_blank" rel="noopener">
+                  SISANGKET<i class="fas fa-arrow-up-right-from-square"
+                    style="font-size: 0.75rem; vertical-align: middle; opacity: 0.7;"></i>
+                </a>
+              </h3>
+              <p class="project-desc">
+                Portal pelayanan publik dan administrasi kependudukan digital terintegrasi untuk efisiensi birokrasi dan
+                transparansi warga Kelurahan Sangket, Buleleng.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Next.js</span>
+                <span class="project-tag">React</span>
+                <span class="project-tag">Tailwind CSS</span>
+                <span class="project-tag">Supabase</span>
+                <span class="project-tag">Vercel</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Mepandes Map -->
+          <div class="project-card" data-category="tech">
+            <div class="project-thumb">
+              <span class="project-category-badge">Cultural WebGIS</span>
+              <img src="assets/images/projects/mepandes.jpg" alt="Mepandes Map">
+              <div class="project-overlay-action">
+                <a href="#" class="action-circle-btn" data-modal-target
+                  data-title="Mepandes Map — Pemetaan Geospasial Upacara Adat Bali"
+                  data-desc="Inovasi pemetaan tematik berbasis spasial untuk mendokumentasikan dan memetakan persebaran titik upacara Manusa Yadnya (Mepandes / Potong Gigi) di Bali. Dilengkapi filter titik lokasi griya pelaksana, jadwal upacara adat, serta informasi budaya kearifan lokal."
+                  data-link="https://mepandes-map.vercel.app/" data-img="assets/images/projects/mepandes.jpg">
+                  <i class="fas fa-eye"></i>
+                </a>
+                <a href="https://mepandes-map.vercel.app/" target="_blank" rel="noopener" class="action-circle-btn"
+                  title="Kunjungi Live Website">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">
+                <a href="https://mepandes-map.vercel.app/" target="_blank" rel="noopener">
+                  Invitation<i class="fas fa-arrow-up-right-from-square"
+                    style="font-size: 0.75rem; vertical-align: middle; opacity: 0.7;"></i>
+                </a>
+              </h3>
+              <p class="project-desc">
+                Sistem informasi geospasial tematik pelestarian budaya Bali untuk memetakan titik pelaksanaan ritual
+                Mepandes, persebaran griya, dan jadwal upacara adat.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">WebGIS</span>
+                <span class="project-tag">Leaflet</span>
+                <span class="project-tag">GeoJSON</span>
+                <span class="project-tag">Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: WebGIS Analyzer -->
+          <div class="project-card" data-category="tech">
+            <div class="project-thumb">
+              <span class="project-category-badge">Geospatial Analytics</span>
+              <img src="assets/images/projects/webgis-analyzer.jpg" alt="WebGIS Analyzer">
+              <div class="project-overlay-action">
+                <a href="#" class="action-circle-btn" data-modal-target
+                  data-title="WebGIS Analyzer — Spatial Data Analytics & Layer Engine"
+                  data-desc="Aplikasi analisis spasial canggih berbasis peramban (browser) yang memudahkan pengguna memuat berkas GeoJSON, melakukan kalkulasi luas dan jarak poligon, dynamic spatial buffering, query atribut dinamis, dan visualisasi tematik multi-layer secara instan."
+                  data-link="https://webgis-analyzer.vercel.app/" data-img="assets/images/projects/webgis-analyzer.jpg">
+                  <i class="fas fa-eye"></i>
+                </a>
+                <a href="https://webgis-analyzer.vercel.app/" target="_blank" rel="noopener" class="action-circle-btn"
+                  title="Kunjungi Live Website">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">
+                <a href="https://webgis-analyzer.vercel.app/" target="_blank" rel="noopener">
+                  WebGIS Analyzer <i class="fas fa-arrow-up-right-from-square"
+                    style="font-size: 0.75rem; vertical-align: middle; opacity: 0.7;"></i>
+                </a>
+              </h3>
+              <p class="project-desc">
+                Perangkat komputasi dan analisis spasial berbasis web untuk pemrosesan layer, buffering geometris,
+                pengukuran poligon, dan visualisasi data peta instan di browser.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">WebGIS</span>
+                <span class="project-tag">Turf.js</span>
+                <span class="project-tag">Mapbox GL</span>
+                <span class="project-tag">Spatial Engine</span>
+                <span class="project-tag">Next.js</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: Zombie Shooter XR -->
+          <div class="project-card" data-category="tech">
+            <div class="project-thumb">
+              <span class="project-category-badge">WebXR / 3D Game</span>
+              <img src="assets/images/projects/zombie-shooter.jpg" alt="Zombie Shooter XR">
+              <div class="project-overlay-action">
+                <a href="#" class="action-circle-btn" data-modal-target
+                  data-title="Zombie Shooter XR — 3D Browser & Virtual Reality Game"
+                  data-desc="Game first-person shooter survival 3D imersif yang memanfaatkan teknologi WebXR dan Three.js/WebGL. Pemain bertahan dari serangan gelombang zombie dengan physics collision, pencahayaan real-time, spatial 3D audio, serta dukungan kontrol desktop PC dan headset Virtual Reality (VR)."
+                  data-link="https://zombie-shooter-xr.vercel.app/"
+                  data-img="assets/images/projects/zombie-shooter.jpg">
+                  <i class="fas fa-eye"></i>
+                </a>
+                <a href="https://zombie-shooter-xr.vercel.app/" target="_blank" rel="noopener" class="action-circle-btn"
+                  title="Mainkan Game Live">
+                  <i class="fas fa-gamepad"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">
+                <a href="https://zombie-shooter-xr.vercel.app/" target="_blank" rel="noopener">
+                  Zombie Shooter XR <i class="fas fa-arrow-up-right-from-square"
+                    style="font-size: 0.75rem; vertical-align: middle; opacity: 0.7;"></i>
+                </a>
+              </h3>
+              <p class="project-desc">
+                Game first-person survival 3D berbasis WebXR dan Three.js, dapat dimainkan langsung di peramban dengan
+                dukungan keyboard/mouse maupun Virtual Reality headset.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">WebXR</span>
+                <span class="project-tag">Three.js</span>
+                <span class="project-tag">WebGL</span>
+                <span class="project-tag">3D Physics</span>
+                <span class="project-tag">Spatial Audio</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION, EXPERIENCE & ORGANIZATION TIMELINE SECTION -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header-centered">
+          <h2 class="hero-title text-gradient" style="font-size: 2.5rem; margin-bottom: 1rem;">
+            Perjalanan & Pengalaman
+          </h2>
+          <p style="color: var(--text-muted); max-width: 620px; margin: 0 auto;">
+            Eksplorasi riwayat pendidikan akademik, pengalaman profesional di industri, serta jejak keaktifan
+            organisasi.
+          </p>
+        </div>
+
+        <!-- Filter Tabs: Education, Experience, Organization -->
+        <div class="filter-wrapper" style="margin-bottom: 3rem;">
+          <div class="filter-nav">
+            <button class="filter-btn timeline-filter-btn active" data-stage="education">
+              <i class="fas fa-graduation-cap"></i> Education
+            </button>
+            <button class="filter-btn timeline-filter-btn" data-stage="experience">
+              <i class="fas fa-briefcase"></i> Experience
+            </button>
+            <button class="filter-btn timeline-filter-btn" data-stage="organization">
+              <i class="fas fa-users"></i> Organization
+            </button>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <!-- ================= EDUCATION ITEMS (Kuliah di atas) ================= -->
+          <!-- Edu 1: 2024 – Present (College) -->
+          <div class="timeline-item left" data-stage="education">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-education"><i class="fas fa-graduation-cap"></i> Higher
+                  Education</span>
+                <span class="timeline-period">2024 – Present</span>
+              </div>
+              <h3 class="timeline-role">Bachelor of Applied Software Engineering Technology</h3>
+              <div class="timeline-org">Universitas Pendidikan Ganesha (Undiksha)</div>
+              <p class="timeline-desc">
+                Program D4 – Teknologi Rekayasa Perangkat Lunak. Mempelajari rekayasa perangkat lunak modern, arsitektur
+                aplikasi web & mobile mutakhir, sistem informasi geospasial (WebGIS), serta komputasi terapan.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">D4 TRPL</span>
+                <span class="timeline-skill-tag">Software Engineering</span>
+                <span class="timeline-skill-tag">Full-Stack Development</span>
+                <span class="timeline-skill-tag">WebGIS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Edu 2: 2021 – 2024 (Vocational High School) -->
+          <div class="timeline-item right" data-stage="education">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-education"><i class="fas fa-school"></i> Vocational High School</span>
+                <span class="timeline-period">2021 – 2024</span>
+              </div>
+              <h3 class="timeline-role">Sekolah Menengah Kejuruan</h3>
+              <div class="timeline-org">SMK Negeri 3 Singaraja</div>
+              <p class="timeline-desc">
+                Menyelesaikan pendidikan kejuruan teknik dengan penguasaan kompetensi terapan, pemecahan masalah
+                algoritma komputasi, perancangan multimedia visual, serta kedisiplinan dan profesionalisme kerja.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Kejuruan Vokasi</span>
+                <span class="timeline-skill-tag">Multimedia</span>
+                <span class="timeline-skill-tag">Dasar IT</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Edu 3: 2018 – 2021 (Junior High School) -->
+          <div class="timeline-item left" data-stage="education">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-education"><i class="fas fa-book-reader"></i> Junior High
+                  School</span>
+                <span class="timeline-period">2018 – 2021</span>
+              </div>
+              <h3 class="timeline-role">Sekolah Menengah Pertama</h3>
+              <div class="timeline-org">SMP Negeri 1 Singaraja</div>
+              <p class="timeline-desc">
+                Menempuh pendidikan menengah pertama di Singaraja dengan aktif berprestasi di bidang akademik, sains,
+                serta awal mula tumbuhnya ketertarikan mendalam pada dunia sains dan teknologi informasi.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Pendidikan Menengah</span>
+                <span class="timeline-skill-tag">Sains & Komputer</span>
+                <span class="timeline-skill-tag">Organisasi Siswa</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Edu 4: 2012 – 2018 (Elementary School) -->
+          <div class="timeline-item right" data-stage="education">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-education"><i class="fas fa-shapes"></i> Elementary School</span>
+                <span class="timeline-period">2012 – 2018</span>
+              </div>
+              <h3 class="timeline-role">Sekolah Dasar</h3>
+              <div class="timeline-org">SD Negeri 1 Sangsit</div>
+              <p class="timeline-desc">
+                Menyelesaikan pendidikan dasar selama 6 tahun di Desa Sangsit, menanamkan dasar-dasar budi pekerti,
+                nalar matematika logis, kreativitas belajar, serta nilai-nilai kebersamaan sosial.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Pendidikan Dasar</span>
+                <span class="timeline-skill-tag">Karakter & Nilai Belajar</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Edu 5: 2010 – 2012 (Kindergarten) -->
+          <div class="timeline-item left" data-stage="education">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-education"><i class="fas fa-child"></i> Kindergarten</span>
+                <span class="timeline-period">2010 – 2012</span>
+              </div>
+              <h3 class="timeline-role">Taman Kanak-Kanak</h3>
+              <div class="timeline-org">TK Budhi Yasa</div>
+              <p class="timeline-desc">
+                Pendidikan anak usia dini sebagai langkah awal pembentukan karakter, motorik imajinatif, sosialisasi
+                lingkungan sebaya, dan penanaman rasa ingin tahu positif.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Pendidikan Anak Usia Dini</span>
+                <span class="timeline-skill-tag">Imajinasi & Sosialisasi</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= EXPERIENCE ITEMS ================= -->
+          <!-- Exp 1: WebGIS & Software Projects -->
+          <div class="timeline-item left" data-stage="experience">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-experience"><i class="fas fa-briefcase"></i> WebGIS & Software
+                  Dev</span>
+                <span class="timeline-period">2024 – Present</span>
+              </div>
+              <h3 class="timeline-role">Web & Geospatial Developer</h3>
+              <div class="timeline-org">Freelance & Public Sector Projects</div>
+              <p class="timeline-desc">
+                Mengembangkan platform WebGIS interaktif seperti LAPORBULELENG (Satpol PP Kab. Buleleng), portal resmi
+                Desa Sangket, Mepandes Map, dan WebGIS Analyzer dengan integrasi peta spasial real-time dan performa
+                tinggi.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">WebGIS</span>
+                <span class="timeline-skill-tag">React / Next.js</span>
+                <span class="timeline-skill-tag">Leaflet & GeoJSON</span>
+                <span class="timeline-skill-tag">Supabase</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exp 2: 3D & WebXR Game Dev -->
+          <div class="timeline-item right" data-stage="experience">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-experience"><i class="fas fa-vr-cardboard"></i> 3D & WebXR
+                  Interactive</span>
+                <span class="timeline-period">2023 – 2024</span>
+              </div>
+              <h3 class="timeline-role">Interactive 3D & Game Developer</h3>
+              <div class="timeline-org">Independent Projects</div>
+              <p class="timeline-desc">
+                Membangun game first-person survival 3D berbasis WebXR dan Unity WebGL (Zombie Shooter XR) dengan
+                physics collision, pencahayaan dinamis, spatial audio, serta dukungan kontrol PC dan headset Virtual
+                Reality.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Unity</span>
+                <span class="timeline-skill-tag">WebGL</span>
+                <span class="timeline-skill-tag">WebXR</span>
+                <span class="timeline-skill-tag">3D Physics</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exp 3: Videography & Creative Visual -->
+          <div class="timeline-item left" data-stage="experience">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-experience"><i class="fas fa-video"></i> Video Production</span>
+                <span class="timeline-period">2022 – 2024</span>
+              </div>
+              <h3 class="timeline-role">Videographer & Post-Production Specialist</h3>
+              <div class="timeline-org">Creative Visual & Media Projects</div>
+              <p class="timeline-desc">
+                Memproduksi karya video sinematik teaser kampus, aftermovie event festival akbar, liputan multi-kamera,
+                serta color grading profesional di Premiere Pro dan DaVinci Resolve.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Premiere Pro</span>
+                <span class="timeline-skill-tag">DaVinci Resolve</span>
+                <span class="timeline-skill-tag">Color Grading</span>
+                <span class="timeline-skill-tag">Cinematic Video</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exp 4: Photography & Graphic Design -->
+          <div class="timeline-item right" data-stage="experience">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-experience"><i class="fas fa-camera-retro"></i> Creative
+                  Visuals</span>
+                <span class="timeline-period">2021 – 2023</span>
+              </div>
+              <h3 class="timeline-role">Graphic Designer & Event Photographer</h3>
+              <div class="timeline-org">Freelance & Commercial Clients</div>
+              <p class="timeline-desc">
+                Menangani pemotretan dokumentasi panggung acara berskala besar, editorial portrait profil mahasiswa
+                berprestasi, serta desain grafis materi promosi digital dan cetak.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Sony Alpha</span>
+                <span class="timeline-skill-tag">Lightroom</span>
+                <span class="timeline-skill-tag">Photoshop</span>
+                <span class="timeline-skill-tag">Visual Identity</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= ORGANIZATION ITEMS ================= -->
+          <!-- Org 1: KOORMA TRPL (2025–2026) -->
+          <div class="timeline-item left" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"></i> HMJ TI UNDIKSHA</span>
+                <span class="timeline-period">2025 – 2026</span>
+              </div>
+              <h3 class="timeline-role">Koordinator Mahasiswa TRPL</h3>
+              <div class="timeline-org">Student Coordinator of Software Engineering Technology Program</span></div>
+              <p class="timeline-desc">
+                Bertindak sebagai penghubung aspirasi antara mahasiswa prodi D4 Teknologi Rekayasa Perangkat Lunak
+                dengan dosen serta pihak jurusan, memfasilitasi komunikasi angkatan, dan mengoordinasikan kegiatan
+                akademik serta kemahasiswaan.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Student Leadership</span>
+                <span class="timeline-skill-tag">TRPL Undiksha</span>
+                <span class="timeline-skill-tag">Aspirasi Mahasiswa</span>
+                <span class="timeline-skill-tag">Academic Coordination</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 2: Wakil Ketua UKM Catur Undiksha (2025–2026) -->
+          <div class="timeline-item right" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"></i> UKM CATUR UNDIKSHA</span>
+                <span class="timeline-period">2025 – 2026</span>
+              </div>
+              <h3 class="timeline-role">Wakil Ketua UKM Catur Undiksha</h3>
+              <div class="timeline-org">Vice Chairman of Undiksha Chess Club</span></div>
+              <p class="timeline-desc">
+                Mengemban amanah kepemimpinan dalam mengelola roda organisasi, menyusun program latihan taktik dan
+                strategi catur berkala, serta mengoordinasikan delegasi atlet catur dalam kompetisi antarperguruan
+                tinggi.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Vice Chairman</span>
+                <span class="timeline-skill-tag">Chess Strategy</span>
+                <span class="timeline-skill-tag">Manajemen UKM</span>
+                <span class="timeline-skill-tag">Event Organizer</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 3: Tim DKV Production -->
+          <div class="timeline-item left" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"><i class="fas fa-film"></i> Tim DKV</span>
+                <span class="timeline-period">SMK</span>
+              </div>
+              <h3 class="timeline-role">Tim DKV Production</h3>
+              <div class="timeline-org">DKV Production Team</span></div>
+              <p class="timeline-desc">
+                Berperan aktif dalam proses produksi video sinematik, film pendek, dan dokumentasi profil kejuruan DKV
+                mulai dari tahap pra-produksi, pengoperasian kamera di lapangan, hingga proses editing dan color
+                grading.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Cinematography</span>
+                <span class="timeline-skill-tag">Video Editing</span>
+                <span class="timeline-skill-tag">Color Grading</span>
+                <span class="timeline-skill-tag">DKV Production</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 4: Tim STEMSI Creative -->
+          <div class="timeline-item right" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"><i class="fas fa-paint-brush"></i> Tim Kreatif</span>
+                <span class="timeline-period">SMK</span>
+              </div>
+              <h3 class="timeline-role">Tim STEMSI Creative</h3>
+              <div class="timeline-org">STEMSI Creative Team</span></div>
+              <p class="timeline-desc">
+                Menjadi bagian dari tim inti kreatif dalam pembuatan visual branding sekolah, desain grafis materi
+                promosi kegiatan kesiswaan, feed media sosial resmi sekolah, banner event, dan materi publikasi digital.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Creative Direction</span>
+                <span class="timeline-skill-tag">Graphic Design</span>
+                <span class="timeline-skill-tag">Social Media Branding</span>
+                <span class="timeline-skill-tag">Visual Content</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 5: Anggota MPK DKV STEMSI (2022–2023) -->
+          <div class="timeline-item left" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"><i class="fas fa-landmark"></i> MPK</span>
+                <span class="timeline-period">2022 – 2023</span>
+              </div>
+              <h3 class="timeline-role">Anggota MPK DKV STEMSI</h3>
+              <div class="timeline-org">Member of MPK DKV STEMSI</span></div>
+              <p class="timeline-desc">
+                Menampung dan menyalurkan aspirasi siswa kompetensi keahlian Desain Komunikasi Visual (DKV), mengawasi
+                pelaksanaan program kerja kesiswaan jurusan, serta berpartisipasi dalam musyawarah perwakilan kelas.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Advokasi Siswa</span>
+                <span class="timeline-skill-tag">Musyawarah</span>
+                <span class="timeline-skill-tag">DKV STEMSI</span>
+                <span class="timeline-skill-tag">Pengawasan Program</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 6: Bankir Putra Dewan AWL (2022–2023) -->
+          <div class="timeline-item right" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"><i class="fas fa-coins"></i> PRAMUKA</span>
+                <span class="timeline-period">2022 – 2023</span>
+              </div>
+              <h3 class="timeline-role">Bankir Putra Dewan AWL</h3>
+              <div class="timeline-org">Bankir Putra, Dewan AWL</span></div>
+              <p class="timeline-desc">
+                Mengelola sirkulasi kas ambalan putra, menyusun rencana anggaran biaya operasional kegiatan perkemahan
+                dan perlombaan, serta menyajikan pelaporan transparansi finansial organisasi kepramukaan.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Manajemen Kas</span>
+                <span class="timeline-skill-tag">Financial Planning</span>
+                <span class="timeline-skill-tag">Pramuka Penegak</span>
+                <span class="timeline-skill-tag">Dewan AWL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 7: Wakil Ketua JIMY (2022–2023) -->
+          <div class="timeline-item left" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"><i class="fas fa-network-wired"></i> JIMY TEAM</span>
+                <span class="timeline-period">2022 – 2023</span>
+              </div>
+              <h3 class="timeline-role">Wakil Ketua JIMY</h3>
+              <div class="timeline-org">Vice Chairman of JIMY</span></div>
+              <p class="timeline-desc">
+                Mendampingi kepemimpinan organisasi dalam mengoordinasikan tim peliputan multimedia sekolah, memimpin
+                divisi operasional publikasi, dan memproduksi warta digital kegiatan kesiswaan.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Vice Chairman</span>
+                <span class="timeline-skill-tag">Media Informasi</span>
+                <span class="timeline-skill-tag">Team Leadership</span>
+                <span class="timeline-skill-tag">Publikasi Sekolah</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 8: Jegeg Bagus STEMSI (2022) -->
+          <div class="timeline-item right" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"><i class="fas fa-crown"></i> DUTA STEMSI</span>
+                <span class="timeline-period">2022</span>
+              </div>
+              <h3 class="timeline-role">Jegeg Bagus STEMSI</h3>
+              <div class="timeline-org">Jegeg Bagus STEMSI Representative</span></div>
+              <p class="timeline-desc">
+                Terpilih sebagai representatif duta sekolah (Jegeg Bagus STEMSI) dalam mempromosikan nilai-nilai
+                kebudayaan Bali, etika kepemimpinan generasi muda, wawasan kejuruan, dan bertugas dalam protokoler acara
+                resmi sekolah.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Duta Sekolah</span>
+                <span class="timeline-skill-tag">Budaya Bali</span>
+                <span class="timeline-skill-tag">Public Speaking</span>
+                <span class="timeline-skill-tag">Keprotokoleran</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 9: Anggota Paskibraka Bayu Werkudara (2021–2023) -->
+          <div class="timeline-item left" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"><i class="fas fa-flag"></i> Pasukan Pengibar
+                  Bendera</span>
+                <span class="timeline-period">2021 – 2023</span>
+              </div>
+              <h3 class="timeline-role">Paskibraka Bayu Werkudara</h3>
+              <div class="timeline-org">Member of Paskibraka Bayu Werkudara</span></div>
+              <p class="timeline-desc">
+                Menjalani pembinaan intensif kedisiplinan dan fisik, bertugas dalam formasi pasukan pengibar bendera
+                merah putih pada upacara hari besar nasional, serta memupuk jiwa patriotisme dan kepemimpinan beregu.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Baris Berbaris (PBB)</span>
+                <span class="timeline-skill-tag">Kedisiplinan</span>
+                <span class="timeline-skill-tag">Teamwork</span>
+                <span class="timeline-skill-tag">Nasionalisme</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 10: Anggota PIK-R Andrayuga (2021–2023) -->
+          <div class="timeline-item right" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"><i class="fas fa-hand-holding-heart"></i> Konseling &
+                  Sosial</span>
+                <span class="timeline-period">2021 – 2023</span>
+              </div>
+              <h3 class="timeline-role">Anggota PIK-R Andrayuga</h3>
+              <div class="timeline-org">Member of PIK-R Andrayuga</span></div>
+              <p class="timeline-desc">
+                Berpartisipasi aktif dalam gerakan konseling sebaya, sosialisasi program Generasi Berencana (GenRe),
+                advokasi kesehatan mental dan fisik remaja, serta kampanye kepedulian sosial di lingkungan sekolah.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Konseling Sebaya</span>
+                <span class="timeline-skill-tag">Program GenRe</span>
+                <span class="timeline-skill-tag">Sosialisasi Remaja</span>
+                <span class="timeline-skill-tag">Aksi Sosial</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 11: Anggota Bidang 3 Dewan AWL (2021–2022) -->
+          <div class="timeline-item left" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"><i class="fas fa-campground"></i> PRAMUKA</span>
+                <span class="timeline-period">2021 – 2022</span>
+              </div>
+              <h3 class="timeline-role">Anggota Bidang 3 AWL</h3>
+              <div class="timeline-org">Member of Division 3, AWL</span></div>
+              <p class="timeline-desc">
+                Bertanggung jawab dalam divisi operasional dan giat lapangan kepramukaan, merancang agenda penjelajahan
+                alam, perkemahan sabtu-minggu (Persami), serta pelatihan sandi dan survival kepanduan.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Operasional Lapangan</span>
+                <span class="timeline-skill-tag">Pramuka AWL</span>
+                <span class="timeline-skill-tag">Event Planning</span>
+                <span class="timeline-skill-tag">Ketangkasan Pramuka</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Org 12: Wakil Ketua MPK STEMSI (2021–2022) -->
+          <div class="timeline-item right" data-stage="organization">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge badge-organization"><i class="fas fa-users-cog"></i>MPK</span>
+                <span class="timeline-period">2021 – 2022</span>
+              </div>
+              <h3 class="timeline-role">Wakil Ketua MPK STEMSI</h3>
+              <div class="timeline-org">Vice Chairman of MPK STEMSI</span></div>
+              <p class="timeline-desc">
+                Menjabat sebagai pimpinan legislatif kesiswaan, memimpin koordinasi lintas komisi perwakilan kelas,
+                mengawasi keterlaksanaan program kerja OSIS, serta menjadi wadah musyawarah aspirasi siswa se-sekolah.
+              </p>
+              <div class="timeline-skills">
+                <span class="timeline-skill-tag">Vice Chairman</span>
+                <span class="timeline-skill-tag">MPK STEMSI</span>
+                <span class="timeline-skill-tag">Legislasi Siswa</span>
+                <span class="timeline-skill-tag">Pengawasan OSIS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION (Matching Reference Glass Card) -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card-glass">
+          <!-- Left Col -->
+          <div class="contact-left">
+            <h2>Mari Bangun Sesuatu yang <span class="text-gradient">Luar Biasa</span></h2>
+            <p>
+              Tertarik berkolaborasi dalam pengembangan aplikasi perangkat lunak, produksi visual video sinematik /
+              dokumentasi foto, atau mengundang untuk sharing di organisasi Anda? Jangan ragu untuk menyapa!
+            </p>
+
+            <div class="contact-methods">
+              <a href="mailto:suniaramana53@gmail.com" class="contact-item">
+                <div class="contact-icon-box">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <div style="font-size: 0.8rem; color: var(--text-dim);">Kirim Email</div>
+                  <div style="font-weight: 600;">suniaramana53@gmail.com</div>
+                </div>
+              </a>
+
+              <a href="https://wa.me/6281237610306" target="_blank" rel="noopener" class="contact-item">
+                <div class="contact-icon-box">
+                  <i class="fab fa-whatsapp"></i>
+                </div>
+                <div>
+                  <div style="font-size: 0.8rem; color: var(--text-dim);">WhatsApp</div>
+                  <div style="font-weight: 600;">+62 812-3761-0306</div>
+                </div>
+              </a>
+
+              <a href="https://maps.app.goo.gl/XVjGstKCHF367JzT6" target="_blank" rel="noopener" class="contact-item">
+                <div class="contact-icon-box">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <div style="font-size: 0.8rem; color: var(--text-dim);">Lokasi</div>
+                  <div style="font-weight: 600;">Singaraja, Bali</div>
+                </div>
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="contact-socials">
+              <a href="https://github.com/mardanaputra" target="_blank" rel="noopener" class="social-link"
+                title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/suniaramana-mardana-putra-b67a273bb/" target="_blank" rel="noopener"
+                class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://instagram.com/mardanaptra" target="_blank" rel="noopener" class="social-link"
+                title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.youtube.com/@Suniaramana" target="_blank" rel="noopener" class="social-link"
+                title="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <!-- Right Col: Interactive Contact Form -->
+          <div class="contact-right">
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="name" class="form-label">Nama Lengkap</label>
+                <input type="text" id="name" class="form-input" placeholder="Masukkan nama Anda..." required>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Alamat Email</label>
+                <input type="email" id="email" class="form-input" placeholder="example@gmail.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="interest" class="form-label">Topik Kolaborasi</label>
+                <select id="interest" class="form-input" style="background: rgba(10, 16, 31, 0.85); color: #fff;">
+                  <option value="software">Pembuatan Software / Web Dev</option>
+                  <option value="software">Pembuatan Game / Game Dev</option>
+                  <option value="media">Fotografi & Videografi</option>
+                  <option value="org">Event / Kolaborasi Organisasi</option>
+                  <option value="other">Diskusi & Networking</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Pesan Anda</label>
+                <textarea id="message" class="form-textarea" placeholder="Ceritakan ide, proyek, atau keperluan Anda..."
+                  required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.95rem;">
+                <i class="fas fa-paper-plane"></i>
+                <span>Kirim Pesan Sekarang</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="nav-brand" style="justify-content: center;">
+        <img src="assets/images/logo-avatar.png" alt="Logo" class="brand-icon">
+        <span class="brand-name">Mardana Putra</span>
+      </a>
+      <p class="footer-copy">
+        &copy; 2026 Mardana Putra. Designed & Crafted with code, passion, and creativity.
+      </p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR IMAGES / VIDEOS -->
+  <div id="project-modal" class="modal-backdrop">
+    <div class="modal-container">
+      <button class="modal-close-btn" aria-label="Tutup"><i class="fas fa-times"></i></button>
+      <div class="modal-media-box">
+        <!-- Injected via JavaScript -->
+      </div>
+      <div class="modal-content-box">
+        <h3 class="modal-title">Judul Proyek</h3>
+        <p class="modal-desc">Deskripsi lengkap proyek akan tampil di sini.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- KELAS DIGITAL MODAL -->
+  <div id="kelas-modal" class="modal-backdrop">
+    <div class="modal-container game-modal-container">
+      <button class="modal-close-btn kelas-modal-close" aria-label="Tutup"><i class="fas fa-times"></i></button>
+
+      <div class="game-modal-body">
+        <div class="game-modal-header">
+          <span class="game-badge"><i class="fas fa-chalkboard-teacher"></i> Ruang Belajar Virtual</span>
+          <h2 class="game-modal-title">Kelas Digital: Logika & Koding</h2>
+          <p class="game-modal-subtitle">Kurikulum pembelajaran pemrograman mandiri dengan modul materi interaktif dan
+            studi kasus nyata:</p>
+        </div>
+
+        <div class="module-list">
+          <div class="module-item">
+            <div class="module-num">01</div>
+            <div class="module-content">
+              <h4>Fondasi Berpikir Komputasional & Algoritma</h4>
+              <p>Mengenal dasar pemecahan masalah (problem solving), dekomposisi persoalan, diagram alur (flowchart),
+                dan pseudocode sederhana.</p>
+            </div>
+          </div>
+
+          <div class="module-item">
+            <div class="module-num">02</div>
+            <div class="module-content">
+              <h4>Logika Percabangan (IF, ELSE-IF, SWITCH)</h4>
+              <p>Mempelajari pengambilan keputusan cerdas dalam program seperti yang diterapkan pada game RoboLogic dan
+                Eco-Bot.</p>
+            </div>
+          </div>
+
+          <div class="module-item">
+            <div class="module-num">03</div>
+            <div class="module-content">
+              <h4>Perulangan (Looping) & Manipulasi Data</h4>
+              <p>Menguasai struktur perulangan FOR, WHILE, iterasi array data, dan otomasi alur pemrosesan berulang.</p>
+            </div>
+          </div>
+
+          <div class="module-item">
+            <div class="module-num">04</div>
+            <div class="module-content">
+              <h4>Proyek Game & Aplikasi Web Interaktif</h4>
+              <p>Menggabungkan seluruh konsep logika dasar menjadi sebuah mini-game dan aplikasi interaktif siap
+                publikasi.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 1rem; justify-content: flex-end; flex-wrap: wrap;">
+          <a href="#contact" class="btn btn-primary"
+            onclick="document.getElementById('kelas-modal').classList.remove('active'); document.body.style.overflow='';">
+            <i class="fas fa-paper-plane"></i> Konsultasi / Gabung Kelas
+          </a>
+          <button class="btn btn-glass" onclick="alert('Silabus kelas digital siap diunduh!')">
+            <i class="fas fa-book-open"></i> Unduh Silabus Lengkap
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BANK SOAL & KUIS MODAL -->
+  <div id="banksoal-modal" class="modal-backdrop">
+    <div class="modal-container game-modal-container">
+      <button class="modal-close-btn banksoal-modal-close" aria-label="Tutup"><i class="fas fa-times"></i></button>
+
+      <div class="game-modal-body">
+        <div class="game-modal-header">
+          <span class="game-badge"><i class="fas fa-clipboard-check"></i> Uji Pemahaman Mandiri</span>
+          <h2 class="game-modal-title">Bank Soal & Simulasi Kuis Koding</h2>
+          <p class="game-modal-subtitle">Asah logika pemrograman kamu dengan simulasi kuis interaktif berikut:</p>
+        </div>
+
+        <!-- Interactive Quiz Simulation Box -->
+        <div class="quiz-box">
+          <div
+            style="font-size: 0.78rem; text-transform: uppercase; color: #a1a1aa; font-weight: 600; margin-bottom: 0.4rem;">
+            <i class="fas fa-question-circle"></i> Simulasi Soal Logika #01
+          </div>
+          <div class="quiz-question">
+            Pada sistem <strong>Eco-Bot</strong>, jika variabel <code>jenis_sampah = "Kaleng Aluminium"</code>, kondisi
+            IF manakah yang paling tepat untuk mengarahkannya ke tempat daur ulang logam?
+          </div>
+
+          <div class="quiz-options">
+            <button class="quiz-opt-btn" data-answer="wrong">
+              <span>A.</span> <code>if (sampah == "Daun")</code>
+            </button>
+            <button class="quiz-opt-btn" data-answer="correct">
+              <span>B.</span> <code>if (sampah == "Logam" || "Kaleng")</code>
+            </button>
+            <button class="quiz-opt-btn" data-answer="wrong">
+              <span>C.</span> <code>while (sampah != "Plastik")</code>
+            </button>
+            <button class="quiz-opt-btn" data-answer="wrong">
+              <span>D.</span> <code>else { buang_ke_tanah(); }</code>
+            </button>
+          </div>
+
+          <div id="quiz-feedback-box" class="quiz-feedback"></div>
+        </div>
+
+        <!-- Bank Soal Categories -->
+        <div class="bank-packs-grid">
+          <div class="bank-pack-item">
+            <div class="bank-pack-num">20+ Soal</div>
+            <div class="bank-pack-label">Percabangan IF-ELSE</div>
+          </div>
+          <div class="bank-pack-item">
+            <div class="bank-pack-num">15+ Soal</div>
+            <div class="bank-pack-label">Perulangan & Flowchart</div>
+          </div>
+          <div class="bank-pack-item">
+            <div class="bank-pack-num">15+ Soal</div>
+            <div class="bank-pack-label">Studi Kasus Game Koding</div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 1rem; justify-content: flex-end; flex-wrap: wrap;">
+          <button class="btn btn-primary" onclick="alert('Kumpulan paket bank soal format PDF berhasil diunduh!')">
+            <i class="fas fa-file-pdf"></i> Unduh Bank Soal (PDF)
+          </button>
+          <a href="#contact" class="btn btn-glass"
+            onclick="document.getElementById('banksoal-modal').classList.remove('active'); document.body.style.overflow='';">
+            <i class="fas fa-envelope"></i> Request Soal Tambahan
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GAME SELECTION & IN-WEB PLAYER MODAL -->
+  <div id="game-modal" class="modal-backdrop">
+    <div class="modal-container game-modal-container">
+      <button class="modal-close-btn game-modal-close" aria-label="Tutup"><i class="fas fa-times"></i></button>
+
+      <!-- View 1: Game Choice Selection -->
+      <div id="game-selection-view" class="game-modal-body">
+        <div class="game-modal-header">
+          <span class="game-badge"><i class="fas fa-gamepad"></i> Game Edukasi Koding</span>
+          <h2 class="game-modal-title">Pilih Game untuk Dimainkan</h2>
+          <p class="game-modal-subtitle">Uji logika algoritma & koding kamu melalui 2 game interaktif berbasis web karya
+            saya berikut ini:</p>
+        </div>
+
+        <div class="game-cards-grid">
+          <!-- Game 1: Eco-Bot -->
+          <div class="game-choice-card">
+            <div class="game-choice-icon">
+              <i class="fas fa-robot"></i>
+            </div>
+            <div class="game-choice-tag">Logika If-Else & Perulangan</div>
+            <h3 class="game-choice-title">🤖 Eco-Bot: Penyelamat Lingkungan</h3>
+            <p class="game-choice-desc">Bantu robot Eco-Bot menyortir berbagai jenis sampah di ban berjalan dengan
+              menyusun kondisi logika dan perulangan secara tepat.</p>
+            <div class="game-choice-actions">
+              <button class="btn btn-primary btn-play-game" data-game-src="eco-bot/index.html"
+                data-game-title="Eco-Bot: Penyelamat Lingkungan">
+                <i class="fas fa-play"></i> Mainkan di Web
+              </button>
+              <a href="eco-bot/index.html" target="_blank" rel="noopener" class="btn btn-glass"
+                style="font-size: 0.85rem; padding: 0.5rem 1rem;">
+                <i class="fas fa-external-link-alt"></i> Tab Baru
+              </a>
+            </div>
+          </div>
+
+          <!-- Game 2: Robo-Logic -->
+          <div class="game-choice-card">
+            <div class="game-choice-icon">
+              <i class="fas fa-microchip"></i>
+            </div>
+            <div class="game-choice-tag">Algoritma & Percabangan</div>
+            <h3 class="game-choice-title">🕹️ RoboLogic: Navigasi Labirin</h3>
+            <p class="game-choice-desc">Pandu robot melewati labirin berliku dan penuh rintangan menggunakan logika
+              percabangan IF-ELSE untuk mencapai titik tujuan.</p>
+            <div class="game-choice-actions">
+              <button class="btn btn-primary btn-play-game" data-game-src="robo-logic/index.html"
+                data-game-title="RoboLogic: Navigasi Labirin">
+                <i class="fas fa-play"></i> Mainkan di Web
+              </button>
+              <a href="robo-logic/index.html" target="_blank" rel="noopener" class="btn btn-glass"
+                style="font-size: 0.85rem; padding: 0.5rem 1rem;">
+                <i class="fas fa-external-link-alt"></i> Tab Baru
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- View 2: In-Web Game Play (Iframe) -->
+      <div id="game-play-view" style="display: none; width: 100%; height: 100%;">
+        <div class="game-play-bar">
+          <button id="btn-back-to-games" class="btn btn-glass" style="padding: 0.4rem 1rem; font-size: 0.82rem;">
+            <i class="fas fa-arrow-left"></i> Pilih Game Lain
+          </button>
+          <span id="playing-game-title" style="font-weight: 700; font-size: 0.95rem; color: #fff;"></span>
+          <a id="btn-open-game-newtab" href="#" target="_blank" rel="noopener" class="btn btn-glass"
+            style="padding: 0.4rem 1rem; font-size: 0.82rem;">
+            <i class="fas fa-expand"></i> Buka Layar Penuh
+          </a>
+        </div>
+        <div class="game-iframe-wrapper">
+          <iframe id="game-iframe" src="" title="Interactive Game Player" allow="fullscreen"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
