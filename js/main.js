@@ -513,7 +513,7 @@ function initGameModal() {
 }
 
 /* --------------------------------------------------------------------------
-   5c. Kelas Digital Modal
+   5c. Kelas Digital / Nocturn Learn Modal
    -------------------------------------------------------------------------- */
 function initKelasModal() {
   const modal = document.getElementById('kelas-modal');

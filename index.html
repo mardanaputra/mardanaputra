@@ -110,13 +110,18 @@
                 alt="Sumber Belajar Digital YouTube Preview"
                 onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80'"
                 style="width: 100%; height: 100%; object-fit: cover;">
-              <div class="play-indicator">
+              <!-- <div class="play-indicator">
                 <i class="fas fa-play"></i>
-              </div>
+              </div> -->
             </div>
             <div class="showcase-card-overlay">
               <span class="showcase-tag">Sumber Belajar Digital</span>
               <h3 class="showcase-title">Interactive Learning Video</h3>
+              <p class="showcase-card-desc">Media pembelajaran visual & konten edukasi digital interaktif seputar pemrograman.</p>
+              <div class="showcase-card-action">
+                <span>Tonton Video</span>
+                <i class="fas fa-play"></i>
+              </div>
             </div>
           </div>
 
@@ -126,29 +131,42 @@
             <div style="position: relative; width: 100%; height: 180px; overflow: hidden; background: #000;">
               <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80"
                 alt="Game Koding Interaktif">
-              <div class="game-floating-badge">
+              <!-- <div class="game-floating-badge">
                 <i class="fas fa-gamepad"></i> 2 Games
-              </div>
+              </div> -->
             </div>
             <div class="showcase-card-overlay">
               <span class="showcase-tag">Game Interaktif</span>
               <h3 class="showcase-title">Eco-Bot & RoboLogic</h3>
+              <p class="showcase-card-desc">Simulasi logika pemrograman dan algoritma interaktif dalam bentuk game seru.</p>
+              <div class="showcase-card-action">
+                <span>Mainkan Game</span>
+                <i class="fas fa-arrow-right"></i>
+              </div>
             </div>
           </div>
 
-          <!-- Card 3: kelas digital -->
+          <!-- Card 3: kelas digital (Nocturn Learn) -->
           <div class="showcase-card" id="card-kelas-trigger" role="button" tabindex="0"
-            title="Klik untuk melihat modul Kelas Digital">
+            title="Klik untuk membuka detail platform Nocturn Learn & pesan pengembang">
             <div style="position: relative; width: 100%; height: 180px; overflow: hidden; background: #000;">
               <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=600&q=80"
-                alt="Kelas Digital Preview" style="width: 100%; height: 100%; object-fit: cover;">
-              <div class="game-floating-badge">
-                <i class="fas fa-chalkboard-teacher"></i> 4 Modul
-              </div>
+                alt="Nocturn Learn — Kelas Digital Preview" style="width: 100%; height: 100%; object-fit: cover;">
+              <!-- <div class="game-floating-badge">
+                <i class="fas fa-graduation-cap"></i> LMS
+              </div> -->
+              <!-- <div class="play-indicator">
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </div> -->
             </div>
             <div class="showcase-card-overlay">
-              <span class="showcase-tag">Kelas Digital</span>
-              <h3 class="showcase-title">Ruang Belajar Interaktif</h3>
+              <span class="showcase-tag">Kelas Digital & LMS</span>
+              <h3 class="showcase-title">Nocturn Learn</h3>
+              <p class="showcase-card-desc">Platform edukasi pemrograman, logika koding, dan ruang belajar mandiri berbasis web.</p>
+              <div class="showcase-card-action">
+                <span>Gabung Sekarang</span>
+                <i class="fas fa-arrow-right"></i>
+              </div>
             </div>
           </div>
 
@@ -158,13 +176,18 @@
             <div style="position: relative; width: 100%; height: 180px; overflow: hidden; background: #000;">
               <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80"
                 alt="Bank Soal Preview" style="width: 100%; height: 100%; object-fit: cover;">
-              <div class="game-floating-badge">
+              <!-- <div class="game-floating-badge">
                 <i class="fas fa-clipboard-check"></i> 50+ Soal
-              </div>
+              </div> -->
             </div>
             <div class="showcase-card-overlay">
               <span class="showcase-tag">Bank Soal</span>
               <h3 class="showcase-title">Simulasi & Kuis Koding</h3>
+              <p class="showcase-card-desc">Uji pemahaman komputasi dan asah logika algoritma dengan simulasi kuis interaktif.</p>
+              <div class="showcase-card-action">
+                <span>Lihat Soal</span>
+                <i class="fas fa-arrow-right"></i>
+              </div>
             </div>
           </div>
         </div>
@@ -1288,64 +1311,126 @@
     </div>
   </div>
 
-  <!-- KELAS DIGITAL MODAL -->
+  <!-- KELAS DIGITAL / NOCTURN LEARN MODAL -->
   <div id="kelas-modal" class="modal-backdrop">
-    <div class="modal-container game-modal-container">
+    <div class="modal-container game-modal-container nocturn-modal-container">
       <button class="modal-close-btn kelas-modal-close" aria-label="Tutup"><i class="fas fa-times"></i></button>
 
       <div class="game-modal-body">
         <div class="game-modal-header">
-          <span class="game-badge"><i class="fas fa-chalkboard-teacher"></i> Ruang Belajar Virtual</span>
-          <h2 class="game-modal-title">Kelas Digital: Logika & Koding</h2>
-          <p class="game-modal-subtitle">Kurikulum pembelajaran pemrograman mandiri dengan modul materi interaktif dan
-            studi kasus nyata:</p>
+          <span class="game-badge"><i class="fas fa-graduation-cap"></i> Platform Kelas Digital & LMS Modern</span>
+          <h2 class="game-modal-title">Nocturn Learn</h2>
+          <p class="game-modal-subtitle">Platform edukasi pemrograman interaktif, logika komputasi, dan kurikulum belajar mandiri berbasis web.</p>
+        </div>
+
+        <!-- Pesan Pengembang / Developer Message -->
+        <div class="nocturn-message-box">
+          <div class="nocturn-message-header">
+            <div class="nocturn-avatar-wrap">
+              <i class="fas fa-quote-left nocturn-quote-icon"></i>
+            </div>
+            <div class="nocturn-author-info">
+              <div class="nocturn-author-name">
+                <span>I Kadek Mardana Putra</span>
+                <span class="nocturn-verified-icon" title="Pengembang Resmi Nocturn Learn"><i class="fas fa-check-circle"></i></span>
+              </div>
+              <div class="nocturn-author-role">Inisiator & Pengembang Platform Nocturn Learn</div>
+            </div>
+            <div class="nocturn-status-chip">
+              <span class="live-dot"></span> Pesan Pengembang
+            </div>
+          </div>
+          <div class="nocturn-message-body">
+            <p>
+              "Selamat datang di <strong>Nocturn Learn</strong>! Platform ini saya rancang dan kembangkan sebagai ruang edukasi digital mandiri yang terbuka dan interaktif. Belajar pemrograman tidak harus menakutkan; di sini Anda diajak memahami pola pikir komputasional (computational thinking), logika algoritma dasar, hingga merancang proyek web mandiri langkah demi langkah langsung di browser Anda tanpa perlu instalasi rumit. Mari eksplorasi materinya, asah logika koding Anda, dan jadilah inovator teknologi berikutnya!"
+            </p>
+          </div>
+        </div>
+
+        <!-- Highlights Row -->
+        <div class="nocturn-highlights-grid">
+          <div class="nocturn-highlight-item">
+            <div class="highlight-icon"><i class="fas fa-laptop-code"></i></div>
+            <div class="highlight-text">
+              <strong>Web-Based & Interaktif</strong>
+              <span>Akses langsung via browser tanpa setup rumit</span>
+            </div>
+          </div>
+          <div class="nocturn-highlight-item">
+            <div class="highlight-icon"><i class="fas fa-brain"></i></div>
+            <div class="highlight-text">
+              <strong>Logika & Algoritma</strong>
+              <span>Fokus pemahaman problem solving terstruktur</span>
+            </div>
+          </div>
+          <div class="nocturn-highlight-item">
+            <div class="highlight-icon"><i class="fas fa-unlock-alt"></i></div>
+            <div class="highlight-text">
+              <strong>Akses Terbuka</strong>
+              <span>Sarana belajar mandiri siswa & mahasiswa</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section Title: Modul & Kurikulum -->
+        <div class="nocturn-section-title">
+          <i class="fas fa-layer-group"></i> Modul Pembelajaran Utama
         </div>
 
         <div class="module-list">
           <div class="module-item">
             <div class="module-num">01</div>
             <div class="module-content">
-              <h4>Fondasi Berpikir Komputasional & Algoritma</h4>
-              <p>Mengenal dasar pemecahan masalah (problem solving), dekomposisi persoalan, diagram alur (flowchart),
-                dan pseudocode sederhana.</p>
+              <h4>Fondasi Berpikir Komputasional (Computational Thinking)</h4>
+              <p>Mengenal dekomposisi persoalan, pengenalan pola (pattern recognition), abstraksi konsep, dan perancangan diagram alur (flowchart) terstruktur.</p>
             </div>
           </div>
 
           <div class="module-item">
             <div class="module-num">02</div>
             <div class="module-content">
-              <h4>Logika Percabangan (IF, ELSE-IF, SWITCH)</h4>
-              <p>Mempelajari pengambilan keputusan cerdas dalam program seperti yang diterapkan pada game RoboLogic dan
-                Eco-Bot.</p>
+              <h4>Logika Pemrograman, Percabangan & Loop</h4>
+              <p>Mempelajari alur logika kondisi (if-else, switch-case), perulangan dinamis, dan manipulasi data terapan seperti simulasi game koding.</p>
             </div>
           </div>
 
           <div class="module-item">
             <div class="module-num">03</div>
             <div class="module-content">
-              <h4>Perulangan (Looping) & Manipulasi Data</h4>
-              <p>Menguasai struktur perulangan FOR, WHILE, iterasi array data, dan otomasi alur pemrosesan berulang.</p>
+              <h4>Pengembangan Web & Aplikasi Interaktif</h4>
+              <p>Mengaplikasikan seluruh konsep menjadi proyek web mandiri, interaktivitas DOM, dan antarmuka modern yang responsif.</p>
             </div>
           </div>
 
           <div class="module-item">
             <div class="module-num">04</div>
             <div class="module-content">
-              <h4>Proyek Game & Aplikasi Web Interaktif</h4>
-              <p>Menggabungkan seluruh konsep logika dasar menjadi sebuah mini-game dan aplikasi interaktif siap
-                publikasi.</p>
+              <h4>Tantangan Kode & Evaluasi Mandiri</h4>
+              <p>Uji pemahaman mandiri melalui rangkaian latihan koding, kuis interaktif, dan studi kasus praktis berorientasi solusi.</p>
             </div>
           </div>
         </div>
 
-        <div class="modal-footer-actions" style="display: flex; gap: 1rem; justify-content: flex-end; flex-wrap: wrap;">
-          <a href="#contact" class="btn btn-primary"
-            onclick="document.getElementById('kelas-modal').classList.remove('active'); document.body.style.overflow='';">
-            <i class="fas fa-paper-plane"></i> Konsultasi / Gabung Kelas
-          </a>
-          <button class="btn btn-glass" onclick="alert('Silabus kelas digital siap diunduh!')">
-            <i class="fas fa-book-open"></i> Unduh Silabus Lengkap
-          </button>
+        <!-- Action Banner ke Website Nocturn Learn -->
+        <div class="nocturn-action-banner">
+          <div class="action-banner-info">
+            <div class="banner-badge">
+              <span class="live-dot"></span> Live Deployment di Vercel
+            </div>
+            <h4 class="banner-title">Mulai Belajar di Platform Nocturn Learn Sekarang</h4>
+            <div class="banner-url">
+              <i class="fas fa-link"></i> https://nocturnlearn.vercel.app/
+            </div>
+          </div>
+          <div class="action-banner-buttons">
+            <a href="https://nocturnlearn.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary btn-action-launch">
+              <i class="fas fa-arrow-up-right-from-square"></i> Buka Website Nocturn Learn
+            </a>
+            <a href="#contact" class="btn btn-glass"
+              onclick="document.getElementById('kelas-modal').classList.remove('active'); document.body.style.overflow='';">
+              <i class="fas fa-paper-plane"></i> Diskusi & Kolaborasi
+            </a>
+          </div>
         </div>
       </div>
     </div>
