@@ -214,13 +214,26 @@ function initNavbar() {
         if (icon) icon.className = 'fas fa-bars';
       });
     });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (mobileMenu.classList.contains('open') && !mobileMenu.contains(e.target) && !mobileToggle.contains(e.target)) {
+        mobileMenu.classList.remove('open');
+        const icon = mobileToggle.querySelector('i');
+        if (icon) icon.className = 'fas fa-bars';
+      }
+    });
   }
 }
 
 /* --------------------------------------------------------------------------
-   3. 3D Tilt Effect on Cards
+   3. 3D Tilt Effect on Cards (Active only on pointer/mouse devices)
    -------------------------------------------------------------------------- */
 function initTiltEffect() {
+  if (window.matchMedia && window.matchMedia('(hover: none)').matches) {
+    return; // Skip on mobile/touch screens for maximum scroll fluidity
+  }
+
   const tiltCards = document.querySelectorAll('.project-card, .showcase-card, .pillar-item');
 
   tiltCards.forEach((card) => {
